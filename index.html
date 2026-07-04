@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Generator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Resume Generator</h1>
+      <p>Enter your information and generate a clean resume preview.</p>
+    </header>
+    <main>
+      <section class="form-panel">
+        <form id="resume-form">
+          <div class="form-group">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" placeholder="pallavi pandit" required>
+          </div>
+          <div class="form-group">
+            <label for="jobTitle">Job Title</label>
+            <input type="text" id="jobTitle" placeholder="Frontend Developer" required>
+          </div>
+          <div class="form-group">
+            <label for="contact">Contact Info</label>
+            <input type="text" id="contact" placeholder="email@example.com | (123) 456-7890">
+          </div>
+          <div class="form-group">
+            <label for="summary">Professional Summary</label>
+            <textarea id="summary" rows="4" placeholder="Write a short summary about your experience."></textarea>
+          </div>
+          <div class="form-group">
+            <label for="skills">Skills (comma-separated)</label>
+            <input type="text" id="skills" placeholder="HTML, CSS, JavaScript, React">
+          </div>
+          <div class="form-group">
+            <label for="experience">Experience</label>
+            <textarea id="experience" rows="4" placeholder="Company, title, dates, and achievements."></textarea>
+          </div>
+          <div class="form-group">
+            <label for="education">Education</label>
+            <textarea id="education" rows="3" placeholder="School name, degree, graduation year."></textarea>
+          </div>
+          <div class="button-row">
+            <button type="submit">Generate Resume</button>
+            <button type="button" id="clear-button">Clear</button>
+          </div>
+        </form>
+      </section>
+      <section class="preview-panel">
+        <div class="resume-card" id="resume-preview">
+          <div class="resume-header">
+            <h2>Resume Preview</h2>
+            <p class="hint">Fill the form and click Generate Resume.</p>
+          </div>
+          <div id="resume-content" class="resume-content"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
